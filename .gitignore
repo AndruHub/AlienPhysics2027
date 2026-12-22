@@ -1,0 +1,9 @@
+alien-physics-data/
+*.csv
+*.zip
+*.pyc
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
